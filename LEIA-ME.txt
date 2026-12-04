@@ -1,0 +1,8 @@
+Nenhuma captura de tela foi criada porque o laboratório não foi instalado nem executado.
+Se você executar os testes futuramente, adicione aqui imagens próprias e reais:
+- virtualbox-rede-isolada.png
+- kali-terminal.png
+- configuracao-dvwa.png
+- logs-autenticacao.png
+
+Remova dados sensíveis e não apresente imagens ilustrativas como evidência real.
